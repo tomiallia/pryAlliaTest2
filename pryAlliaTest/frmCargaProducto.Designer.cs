@@ -175,12 +175,12 @@
             // 
             this.btnFinalizar.Font = new System.Drawing.Font("Microsoft YaHei", 10F, System.Drawing.FontStyle.Bold);
             this.btnFinalizar.ForeColor = System.Drawing.Color.Black;
-            this.btnFinalizar.Location = new System.Drawing.Point(236, 247);
+            this.btnFinalizar.Location = new System.Drawing.Point(233, 247);
             this.btnFinalizar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnFinalizar.Name = "btnFinalizar";
-            this.btnFinalizar.Size = new System.Drawing.Size(81, 27);
+            this.btnFinalizar.Size = new System.Drawing.Size(84, 27);
             this.btnFinalizar.TabIndex = 11;
-            this.btnFinalizar.Text = "Finalizar";
+            this.btnFinalizar.Text = "Siguiente";
             this.btnFinalizar.UseVisualStyleBackColor = true;
             this.btnFinalizar.Click += new System.EventHandler(this.btnFinalizar_Click);
             // 
